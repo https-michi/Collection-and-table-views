@@ -1,0 +1,16 @@
+# Xcode
+DerivedData/
+build/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdata/
+*.xcuserstate
+
+# Archivos sensibles
+Info.plist
+GoogleService-Info.plist
+*.keys
+*.secrets
+*.env
+
+

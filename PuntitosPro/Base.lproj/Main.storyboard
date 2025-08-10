@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="NAB-xe-LSR">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Peliculas-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="PeliculasViewController" customModule="PuntitosPro" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="300" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="i8G-M5-u5C">
+                                <rect key="frame" x="0.0" y="162" width="393" height="622"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="CategoriaCell" rowHeight="300" id="0Ce-9x-uON" customClass="PeliculasTableViewCell" customModule="PuntitosPro" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="300"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="0Ce-9x-uON" id="rdP-aW-ipo">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="300"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="aXz-8z-t3I">
+                                                    <rect key="frame" x="20" y="11" width="353" height="278"/>
+                                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                    <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="5" minimumInteritemSpacing="5" id="RBe-rd-beT">
+                                                        <size key="itemSize" width="170" height="270"/>
+                                                        <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                                        <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                                        <inset key="sectionInset" minX="5" minY="5" maxX="0.0" maxY="5"/>
+                                                    </collectionViewFlowLayout>
+                                                    <cells>
+                                                        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="PeliculaCell" id="IUU-zu-s0B" customClass="PeliculasCollectionViewCell" customModule="PuntitosPro" customModuleProvider="target">
+                                                            <rect key="frame" x="5" y="4" width="170" height="270"/>
+                                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                            <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="EjL-3C-rJD">
+                                                                <rect key="frame" x="0.0" y="0.0" width="170" height="270"/>
+                                                                <autoresizingMask key="autoresizingMask"/>
+                                                                <subviews>
+                                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="VEX-Vo-Ph7">
+                                                                        <rect key="frame" x="8" y="8" width="154" height="211"/>
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="height" constant="211" id="L4q-3r-Qw1"/>
+                                                                        </constraints>
+                                                                    </imageView>
+                                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ygk-YK-PGt">
+                                                                        <rect key="frame" x="8" y="227" width="154" height="26"/>
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="height" constant="26" id="L7w-H8-6ev"/>
+                                                                        </constraints>
+                                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                                                        <nil key="textColor"/>
+                                                                        <nil key="highlightedColor"/>
+                                                                    </label>
+                                                                </subviews>
+                                                                <constraints>
+                                                                    <constraint firstItem="ygk-YK-PGt" firstAttribute="leading" secondItem="EjL-3C-rJD" secondAttribute="leading" constant="8" id="Jps-Qn-tSu"/>
+                                                                    <constraint firstAttribute="trailing" secondItem="VEX-Vo-Ph7" secondAttribute="trailing" constant="8" id="LR1-5h-H0I"/>
+                                                                    <constraint firstItem="VEX-Vo-Ph7" firstAttribute="top" secondItem="EjL-3C-rJD" secondAttribute="top" constant="8" id="PXC-2Q-Bxa"/>
+                                                                    <constraint firstItem="ygk-YK-PGt" firstAttribute="top" secondItem="VEX-Vo-Ph7" secondAttribute="bottom" constant="8" symbolic="YES" id="cih-xz-Z9r"/>
+                                                                    <constraint firstAttribute="trailing" secondItem="ygk-YK-PGt" secondAttribute="trailing" constant="8" id="f87-Q4-JX6"/>
+                                                                    <constraint firstItem="VEX-Vo-Ph7" firstAttribute="leading" secondItem="EjL-3C-rJD" secondAttribute="leading" constant="8" id="wLU-9O-sLO"/>
+                                                                </constraints>
+                                                            </collectionViewCellContentView>
+                                                            <size key="customSize" width="170" height="270"/>
+                                                            <connections>
+                                                                <outlet property="peliculaImageView" destination="VEX-Vo-Ph7" id="naO-2t-jf4"/>
+                                                                <outlet property="peliculaLabel" destination="ygk-YK-PGt" id="64m-KK-rWo"/>
+                                                            </connections>
+                                                        </collectionViewCell>
+                                                    </cells>
+                                                </collectionView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstAttribute="trailingMargin" secondItem="aXz-8z-t3I" secondAttribute="trailing" id="E2L-PI-WLN"/>
+                                                <constraint firstItem="aXz-8z-t3I" firstAttribute="top" secondItem="rdP-aW-ipo" secondAttribute="topMargin" id="d3d-6h-nQR"/>
+                                                <constraint firstAttribute="bottomMargin" secondItem="aXz-8z-t3I" secondAttribute="bottom" id="dA7-M9-sna"/>
+                                                <constraint firstItem="aXz-8z-t3I" firstAttribute="leading" secondItem="rdP-aW-ipo" secondAttribute="leadingMargin" id="gOW-iB-05O"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="PeliculasCollectionView" destination="aXz-8z-t3I" id="7oW-yv-Zo3"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="BYZ-38-t0r" id="XUV-u9-fPn"/>
+                                    <outlet property="delegate" destination="BYZ-38-t0r" id="rdP-dx-bz3"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="i8G-M5-u5C" secondAttribute="trailing" id="K5D-Ax-meo"/>
+                            <constraint firstItem="i8G-M5-u5C" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="PPs-h4-gdr"/>
+                            <constraint firstItem="i8G-M5-u5C" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="fkf-Iv-rtO"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="i8G-M5-u5C" secondAttribute="bottom" id="yyA-SE-QBg"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Peliculas" id="yjm-Mg-duS"/>
+                    <connections>
+                        <outlet property="PeliculasTableView" destination="i8G-M5-u5C" id="MWx-tX-miv"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="953.43511450381675" y="-27.464788732394368"/>
+        </scene>
+        <!--Listado View Controller-->
+        <scene sceneID="scU-Gl-AAM">
+            <objects>
+                <viewController id="hgD-qi-aPr" customClass="ListadoViewController" customModule="PuntitosPro" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="PGq-zY-VWC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="Igq-xp-9nC">
+                                <rect key="frame" x="0.0" y="162" width="393" height="622"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" automaticEstimatedItemSize="YES" minimumLineSpacing="10" minimumInteritemSpacing="10" id="ymN-BK-ZYV">
+                                    <size key="itemSize" width="166" height="232"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                                <cells>
+                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="ListadoPintCollectionViewCell" id="kZs-yI-lFG" customClass="ListadoPintCollectionViewCell" customModule="PuntitosPro" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="166" height="232"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="tiH-lj-7Xa">
+                                            <rect key="frame" x="0.0" y="0.0" width="166" height="232"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Mw4-aV-izs">
+                                                    <rect key="frame" x="8" y="8" width="150" height="187"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                </imageView>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EOu-5y-inT">
+                                                    <rect key="frame" x="62" y="203" width="42" height="21"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </collectionViewCellContentView>
+                                        <size key="customSize" width="166" height="232"/>
+                                        <connections>
+                                            <outlet property="imageView" destination="Mw4-aV-izs" id="QKw-uf-FlU"/>
+                                            <outlet property="titleLabel" destination="EOu-5y-inT" id="c77-un-Hy2"/>
+                                        </connections>
+                                    </collectionViewCell>
+                                </cells>
+                            </collectionView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="GcO-2d-p8T"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Igq-xp-9nC" firstAttribute="top" secondItem="GcO-2d-p8T" secondAttribute="top" id="1je-8O-aFM"/>
+                            <constraint firstItem="GcO-2d-p8T" firstAttribute="trailing" secondItem="Igq-xp-9nC" secondAttribute="trailing" id="4oH-Id-1pB"/>
+                            <constraint firstItem="GcO-2d-p8T" firstAttribute="bottom" secondItem="Igq-xp-9nC" secondAttribute="bottom" id="VNu-5f-a7Y"/>
+                            <constraint firstItem="Igq-xp-9nC" firstAttribute="leading" secondItem="GcO-2d-p8T" secondAttribute="leading" id="YfQ-Ox-RfV"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="WfO-Vf-3nn"/>
+                    <connections>
+                        <outlet property="collectionView" destination="Igq-xp-9nC" id="fwL-Ka-sJK"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="w8x-gH-PvN" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="895" y="1351"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="5XT-nJ-mhh">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="NAB-xe-LSR" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="gcm-XA-7vr">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="k7h-QC-cCl"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="B2t-m7-ycu" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="26.717557251908396" y="-27.464788732394368"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="rSR-uv-qyV">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="bck-eZ-sjb" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="iQm-cz-bie">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="hgD-qi-aPr" kind="relationship" relationship="rootViewController" id="ZaO-33-VlO"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="374-ik-uPG" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="27" y="1351"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
